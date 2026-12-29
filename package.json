@@ -1,0 +1,17 @@
+{
+  "name": "bpz-oauth2-labs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lr4": "node lr4/index.js",
+    "lr5": "node lr5/index.js",
+    "lr6": "node lr6/index.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jose": "^5.9.6",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
